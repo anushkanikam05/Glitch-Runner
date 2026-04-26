@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GLITCH RUNNER: BREAK THE WORLD</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- GLITCH OVERLAY LAYERS -->
+  <div id="glitch-overlay"></div>
+  <div id="scanlines"></div>
+  <div id="rgb-split"></div>
+  <div id="flash-overlay"></div>
+
+  <!-- START SCREEN -->
+  <div id="start-screen">
+    <div class="start-inner">
+      <div class="logo-wrap">
+        <div class="logo-glitch" data-text="GLITCH RUNNER">GLITCH RUNNER</div>
+        <div class="logo-sub" data-text="BREAK THE WORLD">BREAK THE WORLD</div>
+      </div>
+      <div class="stability-bar-wrap">
+        <span class="stab-label">REALITY INTEGRITY</span>
+        <div class="stability-bar"><div class="stability-fill" id="start-stab"></div></div>
+      </div>
+      <div class="start-instructions">
+        <div class="inst-row"><span class="key">← →</span> Change Lane</div>
+        <div class="inst-row"><span class="key">↑</span> Jump &nbsp; <span class="key">↓</span> Slide</div>
+        <div class="inst-row"><span class="key">SPACE</span> Glitch Power</div>
+        <div class="inst-row mobile-note">📱 Swipe to move · Hold to power</div>
+      </div>
+      <button id="start-btn" class="neon-btn">JACK IN</button>
+      <div class="version-tag">v0.∞.ERROR</div>
+    </div>
+  </div>
+
+  <!-- FAKE GAME OVER SCREEN -->
+  <div id="fake-gameover">
+    <div class="fgo-inner">
+      <div class="fgo-title" data-text="GAME OVER">GAME OVER</div>
+      <div class="fgo-sub">REALITY COLLAPSED</div>
+      <div class="fgo-blink">…OR DID IT?</div>
+    </div>
+  </div>
+
+  <!-- REAL GAME OVER -->
+  <div id="real-gameover">
+    <div class="rgo-inner">
+      <div class="rgo-glitch-text" data-text="TERMINATED">TERMINATED</div>
+      <div class="rgo-score">FINAL SCORE: <span id="final-score">0</span></div>
+      <div class="rgo-best">BEST: <span id="best-score">0</span></div>
+      <div class="rgo-stability">REALITY BREACH AT <span id="breach-stability">0</span>%</div>
+      <button class="neon-btn" id="restart-btn">RECONNECT</button>
+    </div>
+  </div>
+
+  <!-- HUD -->
+  <div id="hud">
+    <div class="hud-left">
+      <div class="hud-score-label">SCO#E</div>
+      <div class="hud-score" id="score-display">000000</div>
+    </div>
+    <div class="hud-center">
+      <div class="hud-stability-label">REALITY STABILITY</div>
+      <div class="hud-stability-bar">
+        <div class="hud-stab-fill" id="stability-fill"></div>
+        <span class="hud-stab-pct" id="stability-pct">100%</span>
+      </div>
+    </div>
+    <div class="hud-right">
+      <div class="hud-power-label">GLITCH POWER</div>
+      <div class="power-ring" id="power-ring">
+        <svg viewBox="0 0 60 60"><circle class="power-bg" cx="30" cy="30" r="26"/><circle class="power-arc" id="power-arc" cx="30" cy="30" r="26"/></svg>
+        <span class="power-icon" id="power-icon">⚡</span>
+      </div>
+      <div class="hud-power-status" id="power-status">READY</div>
+    </div>
+  </div>
+
+  <!-- CANVAS -->
+  <canvas id="game-canvas"></canvas>
+
+  <!-- GLITCH MESSAGE OVERLAY -->
+  <div id="glitch-msg" class="glitch-msg"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
